@@ -46,6 +46,7 @@ invalid values). It contains the following properties:
       `excess` rules in schemas)
     - `INTERNAL_ERROR` - an internal error occurred during the validation process. This should not happen in normal
       circumstances and should be reported as a bug.
+- `message` - `string` that provides some more details about how exactly some of your key failed during validation.
 
 ## example
 
@@ -63,6 +64,7 @@ const result = schema.check({
 console.log(result)
 // {
 //     success: false,
-//     type: 'WRONG_TYPE'
+//     type: 'WRONG_TYPE',
+//     message: 'Type mismatch. Expected number, got string'
 // }
 ```
