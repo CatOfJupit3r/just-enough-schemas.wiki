@@ -47,7 +47,7 @@ const schemaShape = {
 };
 ```
 
-### Schema rules
+### Schema Rules
 
 1. excess (`type: string`):
     - `'keep'` - allow excess keys AND keeps them in the result
