@@ -33,16 +33,17 @@ Supported types:
 
 ##### example:
 
-    ```ts
-    const schemaShape{
-        name: 'string',
-        age: 'number',
-        isStudent: 'boolean',
-        address: 'object',
-        hobbies: 'array',
-        extra: 'any',
-    };
-    ```
+
+```ts
+const schemaShape = {
+    name: 'string',
+    age: 'number',
+    isStudent: 'boolean',
+    address: 'object',
+    hobbies: 'array',
+    extra: 'any',
+};
+```
 
 ##### Schema rules
 
