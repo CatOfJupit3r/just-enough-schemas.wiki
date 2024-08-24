@@ -3,7 +3,7 @@
 SuccessfulValidation and FailedValidation are objects that are returned by the check methods of the schema. They contain
 information about the validation result.
 
-## SuccessfulValidation
+# SuccessfulValidation
 
 Type: `object`
 
@@ -13,7 +13,7 @@ This object is returned when the validation is successful. It contains the follo
 - `value` - the value that was validated. The type of this value is the same as the schema that was used to validate
   it. (no matter if this is ExtendedSchema or a regular Schema)
 
-### example
+## example
 
 ```js
 const schema = new Schema({
@@ -35,7 +35,7 @@ console.log(result)
 //     }
 ```
 
-## FailedValidation
+# FailedValidation
 
 Type: `object`
 
@@ -52,7 +52,7 @@ invalid values). It contains the following properties:
     - `INTERNAL_ERROR` - an internal error occurred during the validation process. This should not happen in normal
       circumstances and should be reported as a bug.
 
-### example
+## example
 
 ```js
 const schema = new Schema({
