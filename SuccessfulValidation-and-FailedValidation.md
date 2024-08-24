@@ -44,6 +44,7 @@ invalid values). It contains the following properties:
     - `MISSING_KEYS` - the object is missing some keys that are required by the schema
     - `EXCESS_KEYS` - the object has some keys that are not allowed by the schema (this can be controlled by the
       `excess` rules in schemas)
+    - `CALLBACK_FAILED` - is returned if callback has returned false value (e.g. email regex mismatch).
     - `INTERNAL_ERROR` - an internal error occurred during the validation process. This should not happen in normal
       circumstances and should be reported as a bug.
 - `message` - `string` that provides some more details about how exactly some of your key failed during validation.
