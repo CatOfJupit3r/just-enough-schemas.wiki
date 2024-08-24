@@ -1,8 +1,8 @@
 Schema is a class used for defining and validating object in your code.
 
 When you use `Schema`, you will get as a result of validation.
-If everything went alright, then you will get `SuccessfulValidation` with `value` field, which is shaped like your
-schema. Else, you will get `FailedValidation` with `type` field, describing what went wrong.
+If everything went alright, then you will get [`SuccessfulValidation`](https://github.com/CatOfJupit3r/just-enough-schemas/wiki/SuccessfulValidation-and-FailedValidation#successfulvalidation) with `value` field, which is shaped like your
+schema. Else, you will get [FailedValidation](https://github.com/CatOfJupit3r/just-enough-schemas/wiki/SuccessfulValidation-and-FailedValidation#failedvalidation) with `type` field, describing what went wrong.
 
 If you are using TypeScript, then you do not need to give `Schema` implied type. Schemas automatically figure out what
 your objects type will be. However, you do need to check if validation result is success or failure, as they have
