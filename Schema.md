@@ -11,7 +11,7 @@ different shaped data.
 However, `Schema` class does not support complex validation. If you need to check if array element are of some type or
 you want to check nested objects, then you have to use `ExtendedSchema`.
 
-# Schema
+# Methods
 
 ## constructor(schema: `Schema shape`, rules?: `Schema rules`)
 
