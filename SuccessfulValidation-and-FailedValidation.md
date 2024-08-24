@@ -1,8 +1,3 @@
-`SuccessfulValidation` or `FailedValidation`
-
-SuccessfulValidation and FailedValidation are objects that are returned by the check methods of the schema. They contain
-information about the validation result.
-
 # SuccessfulValidation
 
 Type: `object`
