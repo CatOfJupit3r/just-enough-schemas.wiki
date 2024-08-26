@@ -63,6 +63,8 @@ Extended Schema has a lot of predefined methods for adding fields with specific 
 - `addArrayField(...)`;
 - `addEmailField(...)`;
 - `addRegexField(...)`;
+- `addNullField(...)`;
+- `addNullableField(...)`;
 - `addArrayOfElementsField(...)`.
 
 ## check(input)
