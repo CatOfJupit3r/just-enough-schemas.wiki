@@ -22,6 +22,10 @@ the [addExtendedSchemaField method](#addextendedschemafield--).
     - `'clean'` - allow excess keys BUT removes them from the result
     - `'forbid'` - forbid excess keys, failing validation if any are present
 
+## toJson()
+
+Returns a user-friendly representation of schema. This way, you can provide expected data in case of bad request.
+
 ## addField(key: string, type: SchemaFieldDefinition)
 
 ### SchemaFieldDefinition
