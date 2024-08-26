@@ -32,6 +32,7 @@ Supported types:
 - `'object'`
 - `'array'`
 - `'any'`
+- `'null'`
 
 #### example:
 
